@@ -2809,6 +2809,73 @@ button {
     color:#dbeafe;
 }
 
+/* Phase toggle button */
+.phase-controls {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0 35px;
+}
+
+.phase-toggle-btn {
+    background: linear-gradient(135deg, #367df5, #174bd8);
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.phase-toggle-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(30, 100, 255, 0.3);
+}
+
+/* Default layout: Foundation + Intermediate */
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.overview-grid .senior-card {
+    display: none;
+}
+
+/* Senior Phase standalone layout */
+.overview-grid.senior-only {
+    grid-template-columns: 1fr;
+}
+
+.overview-grid.senior-only .phase-card:not(.senior-card) {
+    display: none;
+}
+
+.overview-grid.senior-only .senior-card {
+    display: block;
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 65%;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+    .overview-grid.senior-only .senior-card {
+        width: 80%;
+    }
+}
+
+@media (max-width: 600px) {
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .overview-grid.senior-only .senior-card {
+        width: 100%;
+    }
+}
 /* ===================================
    GRID
 =================================== */
