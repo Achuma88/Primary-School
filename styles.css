@@ -1433,7 +1433,7 @@ button {
 .learning-title span{
     display:block;
     line-height:1.05;
-    font-weight:800;
+    font-weight:600;
     letter-spacing:-3px;
 }
 .learning-title.one-line{
@@ -1446,7 +1446,7 @@ button {
 .learning-title .line-one,
 .learning-title .line-two{
     font-size: 4.5rem;   /* Same size */
-    letter-spacing: -3px;
+    letter-spacing: -1px;
     display: inline-block;
 }
 .learning-title.title-inline{
@@ -1470,7 +1470,8 @@ button {
 .learning-title .line-two{
     font-size:4rem;
     font-weight:800;
-    letter-spacing:-3px;
+    letter-spacing:-1px;
+    text-transform:capitalize;
 
     color:transparent;
     -webkit-text-fill-color:transparent;
@@ -3643,6 +3644,7 @@ button {
     z-index:2;
     max-width:900px;
     margin:auto;
+    text-transform:capitalize;
 }
 
 .school-stats .section-tag{
@@ -3653,7 +3655,7 @@ button {
     color:#ffc400;
     font-weight:700;
     letter-spacing:2px;
-    text-transform:uppercase;
+    text-transform:capitalize;
 
     margin-bottom:20px;
 }
@@ -3662,6 +3664,7 @@ button {
     color:#fff;
     font-size:clamp(2.7rem,5vw,4.7rem);
     margin-bottom:20px;
+    text-transform:capitalize;
 }
 
 .school-stats p{
@@ -4132,86 +4135,356 @@ font-size: 19px;
 }
 
 
-/* TIMELINE */
-.timeline-section {
-  padding: 80px 8%;
-  background: #05133e;
-}
-
-/* MAIN CARD */
-.timeline-card {
-  background:none;
-  padding: 40px;
-  border-radius: 15px;
-  color: white;
-  
-}
-
-.timeline-card h2 {
-  text-align: center;
-  margin-bottom: 10px;
-}
-
 .timeline-subtitle {
-  text-align: center;
-  font-size: 14px;
-  margin-bottom: 40px;
-  opacity: 0.8;
+    text-align: center;
+    width: 100%;
+    margin: 0 auto 20px;
 }
 
-/* ROW */
-.timeline-row {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
+/* =================================
+   VOORPOS HISTORY BOOKLET
+================================= */
+
+.school-history {
+    padding: 90px 20px;
+    text-align: center;
+    overflow: hidden;
 }
 
-/* EACH ITEM */
-.timeline-box {
-  flex: 1;
-  min-width: 200px;
-  text-align: center;
-  position: relative;
+/* Heading */
+
+.history-heading {
+    margin-bottom: 65px;
 }
 
-/* TOP LINE */
-.timeline-box::before {
-  content: "";
-  position: absolute;
-  top: 8px;
-  left: 0;
-  width: 100%;
-  height: 4px;
-  background: rgba(255,255,255,0.3);
-  z-index: 0;
+.history-heading span {
+    color: #ffc400;
+    font-weight: 700;
+    letter-spacing: 3px;
 }
 
-/* DATE */
-.timeline-date {
-  position: relative;
-  display: inline-block;
-  background:white;
-  color:#05133e;
-  padding: 5px 10px;
-  font-size: 20px;
-  z-index: 1;
+.history-heading h2 {
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin: 15px 0;
 }
 
-/* IMAGE */
-.timeline-box img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 8px;
-  margin: 15px 0;
+.history-heading p {
+    color: rgba(255,255,255,0.75);
 }
 
-/* TEXT */
-.timeline-box p {
-  font-size: 13px;
-  opacity: 0.9;
-  color:white;
+/* Book wrapper */
+
+.book-wrapper {
+    perspective: 2000px;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.history-book {
+    position: relative;
+
+    width: 850px;
+    max-width: 100%;
+    height: 490px;
+
+    display: flex;
+
+    perspective: 2000px;
+    transform-style: preserve-3d;
+}
+
+/* Static left page */
+
+.book-left {
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    width: 50%;
+    height: 100%;
+
+    box-sizing: border-box;
+    padding: 55px 35px;
+
+    background: #eed08d;
+    color: #523709c6;
+
+
+    border-radius: 8px 0 0 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    box-shadow: inset -10px 0 20px rgba(0,0,0,0.08);
+}
+
+.book-small {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.book-left h2 {
+    font-size: 38px;
+    margin: 25px 0;
+    color: #352303c6;
+}
+
+.book-left p {
+    line-height: 1.8;
+    font-size: 17px;
+    color: #523709c6;
+}
+
+.book-footer {
+    margin-top: auto;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.book-line {
+    width: 55px;
+    height: 4px;
+    background: #ffc400;
+    margin: 10px auto 25px;
+}
+
+/* Turning pages */
+
+.book-leaf {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 50%;
+    height: 100%;
+
+    transform-origin: left center;
+    transform-style: preserve-3d;
+
+    transition: transform 1s ease-in-out;
+
+    cursor: pointer;
+}
+
+.book-leaf.flipped {
+    transform: rotateY(-180deg);
+}
+
+/* Page appearance */
+
+.book-page {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    box-sizing: border-box;
+    padding: 35px 30px;
+
+    background: #eed08d;
+    color: #523709c6;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    overflow: hidden;
+}
+
+.book-front {
+    border-radius: 0 8px 8px 0;
+    box-shadow: inset 10px 0 20px rgba(0,0,0,0.06);
+}
+
+.book-back {
+    transform: rotateY(180deg);
+    border-radius: 8px 0 0 8px;
+    box-shadow: inset -10px 0 20px rgba(0,0,0,0.06);
+}
+/* Normal booklet position */
+.history-book {
+    transition: transform 0.8s ease;
+}
+
+/* Centre the back cover at the end */
+.book-wrapper.book-ended .history-book {
+    transform: translateX(25%);
+}
+
+
+/* Page details */
+
+.page-number {
+    align-self: flex-end;
+    color: #523709c6;
+    font-size: 12px;
+}
+
+.page-year {
+    color: #3d2803c6;
+    font-size: 35px;
+    font-weight: 800;
+    margin: 8px 0 15px;
+}
+
+.book-page img {
+    width: 100%;
+    height: 185px;
+
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.book-page h3 {
+    font-size: 22px;
+    margin: 18px 0 8px;
+}
+
+.book-page p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Final page */
+
+.final-page {
+    justify-content: center;
+    background: #14264f;
+    color: white;
+}
+
+.final-page h2 {
+    font-size: 30px;
+    line-height: 1.4;
+}
+
+.final-page p {
+    color: #ffc400;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.final-page .book-footer {
+    color: white;
+}
+
+/* Navigation */
+
+.book-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.book-controls button {
+    padding: 12px 25px;
+
+    background: #14264f;
+    color: white;
+
+    border: 1px solid #ffc400;
+    border-radius: 5px;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.book-controls button:hover:not(:disabled) {
+    background: #ffc400;
+    color: #14264f;
+}
+
+.book-controls button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+#pageIndicator {
+    color: white;
+    font-size: 14px;
+}
+/* Center the booklet when it reaches the back cover */
+.book-wrapper.book-ended {
+    display: flex;
+    justify-content: center;
+}
+
+.book-wrapper.book-ended .history-book {
+    margin: 0 auto;
+}
+/* Mobile */
+
+@media(max-width: 650px) {
+
+    .history-book {
+        height: 390px;
+        width: 100%;
+    }
+
+    .book-left {
+        padding: 20px 12px;
+    }
+
+    .book-left h2 {
+        font-size: 23px;
+    }
+
+    .book-left p {
+        font-size: 12px;
+    }
+
+    .book-small {
+        font-size: 9px;
+    }
+
+    .book-page {
+        padding: 20px 12px;
+    }
+
+    .page-year {
+        font-size: 25px;
+    }
+
+    .book-page img {
+        height: 125px;
+    }
+
+    .book-page h3 {
+        font-size: 16px;
+        margin: 12px 0 6px;
+    }
+
+    .book-page p {
+        font-size: 11px;
+    }
+
+    .final-page h2 {
+        font-size: 20px;
+    }
+
+    .book-controls {
+        gap: 12px;
+    }
+
+    .book-controls button {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
 }
 /* ===================================
    CLASSROOM SHOWCASE
@@ -4626,6 +4899,7 @@ font-size: 19px;
     }
 
 }
+
 /* =========================
    PRINCIPAL SECTION FIXED
 ========================= */

@@ -166,35 +166,134 @@
       <strong>A brief overview of our school’s journey.</strong>
     </p>
 
-    <div class="timeline-row">
 
-      <div class="timeline-box">
-        <span class="timeline-date">1959</span>
-        <img src="images/oldphoto1.webp">
-        <p>School founded.</p>
-      </div>
+    <div class="book-wrapper">
 
-      <div class="timeline-box">
-        <span class="timeline-date"> 2005</span>
-        <img src="images/oldphoto2.webp">
-        <p>Renovations completed.</p>
-      </div>
+        <div class="history-book" id="historyBook">
 
-      <div class="timeline-box">
-        <span class="timeline-date">2024</span>
-        <img src="images/founders.webp">
-        <p>Celebrating 65 years.</p>
-      </div>
+            <!-- LEFT INTRODUCTION PAGE -->
+            <div class="book-left" id="bookIntro">
+                <span class="book-small">VOORPOS PRIMARY SCHOOL</span>
+                <h2>Our Story</h2>
+                <div class="book-line"></div>
+                <p>
+                    A journey of dedication, education,
+                    growth and excellence.
+                </p>
+                <span class="book-footer">ESTABLISHED 1959</span>
+            </div>
 
-      <div class="timeline-box">
-        <span class="timeline-date">Today</span>
-        <img src="images/entrance.webp">
-        <p>Growing in excellence.</p>
-      </div>
-     
+            <!-- PAGE 1 -->
+            <!-- LEAF 1: Page 01 (front) & Page 02 (back) -->
+<div class="book-leaf" style="z-index: 5">
+    <div class="book-page book-front">
+        <span class="page-number">01</span>
+        <span class="page-year">1959</span>
+        <img src="images/oldphoto1.webp" alt="Original school">
+        <h3>Our Beginning</h3>
+        <p>Voorpos Primary School was founded, beginning a legacy of education and excellence.</p>
+    </div>
+
+    <div class="book-page book-back">
+        <span class="page-number">02</span>
+        <span class="page-year">1999</span>
+        <img src="images/library.webp" alt="School library">
+        <h3>Our Progress</h3>
+        <p>Voorpos Primary School library is built.</p>
+    </div>
+</div>
+
+<!-- LEAF 2: Page 03 (front) & Page 04 (back) -->
+<div class="book-leaf" style="z-index: 4">
+    <div class="book-page book-front">
+        <span class="page-number">03</span>
+        <span class="page-year">2004</span>
+        <img src="images/computer lab.webp" alt="Computer lab">
+        <h3>Our Technological Advancement</h3>
+        <p>The school's computer lab is established to enhance digital literacy.</p>
+    </div>
+
+    <div class="book-page book-back">
+        <span class="page-number">04</span>
+        <span class="page-year">2006</span>
+        <img src="images/Swimming pool.webp" alt="School renovations">
+        <h3>A New Aquatic Facility</h3>
+        <p>The school's swimming pool is opened, providing students with more opportunities for physical activity.</p>
+    </div>
+</div>
+
+<!-- LEAF 3: Page 05 (front) & Page 06 (back) -->
+<div class="book-leaf" style="z-index: 3">
+    <div class="book-page book-front">
+        <span class="page-number">05</span>
+        <span class="page-year">2008</span>
+        <img src="images/mr matthee.webp" alt="Mr Matthee">
+        <h3>Mr. Matthee's Legacy</h3>
+        <p>Mr. Matthee appointed as principal, leading the school with dedication and vision.</p>
+    </div>
+
+    <div class="book-page book-back">
+        <span class="page-number">06</span>
+        <span class="page-year">2009</span>
+        <img src="images/voorie.webp" alt="School building">
+        <h3>Celebrating 50 years of Excellence.</h3>
+        <p>50 years of academic excellence and community spirit.</p>
+    </div>
+</div>
+
+<!-- LEAF 4: Page 07 (front) & Page 08 (back) -->
+<div class="book-leaf" style="z-index: 2">
+    <div class="book-page book-front">
+        <span class="page-number">07</span>
+        <span class="page-year">2017</span>
+        <img src="images/bld1.webp" alt="School founders">
+        <h3>Opening of the Aftercare Center</h3>
+        <p>The new Aftercare Center was opened to provide additional support for our students.</p>
+    </div>
+
+    <div class="book-page book-back">
+        <span class="page-number">08</span>
+        <span class="page-year">2018</span>
+        <img src="images/ChessArea.webp" alt="School entrance">
+        <h3>Main Quad Renovation</h3>
+        <p>Main quad undergoes extensive renovation to improve the learning environment.</p>
+    </div>
+</div>
+
+<!-- LEAF 5: Page 09 (front) & Final Page (back) -->
+<div class="book-leaf" style="z-index: 1">
+    <div class="book-page book-front">
+        <span class="page-number">09</span>
+        <span class="page-year">Today</span>
+        <img src="images/entrance.webp" alt="School entrance">
+        <h3>Continuing the Voorpos Legacy</h3>
+        <p>Continuing to build on the foundation of excellence and community spirit.</p>
+    </div>
+
+    <div class="book-page book-back final-page">
+        <h2>Our Story Continues...</h2>
+        <div class="book-line"></div>
+        <p>VOLHARD • PERSEVERE</p>
+        <img src="images/logo.webp" alt="School logo">
+        <span class="book-footer">VOORPOS PRIMARY SCHOOL</span>
+        
 
     </div>
-  </div>
+</div>
+
+        </div>
+
+    </div>
+
+    <!-- BOOK CONTROLS -->
+    <div class="book-controls">
+        <button id="prevPage" disabled>← Previous</button>
+
+        <span id="pageIndicator">Page 1 of 9</span>
+
+        <button id="nextPage">Next →</button>
+    </div>
+
 </section>
 
 <!-- =========================
@@ -493,8 +592,8 @@
   </p>
 
   <div class="contact-person">
-    <h4>admission@voorposprim.co.za</h4>
-    <span>Admission Enquiries</span>
+    <h4>info@voorposprim.co.za</h4>
+    <span>General Enquiries</span>
   </div>
 </section>
 
@@ -531,15 +630,29 @@
                 +27 43 726 1246
             </a>
 
+           
+           
             <a href="mailto:admission@voorposprim.co.za">
                 <i class="fas fa-envelope"></i>
                 admission@voorposprim.co.za
             </a>
+            <a href="mailto:info@voorposprim.co.za">
+                <i class="fas fa-envelope"></i>
+                info@voorposprim.co.za
+            </a>
+            <a href="mailto:debtors@voorposprim.co.za">
+                <i class="fas fa-envelope"></i>
+                debtors@voorposprim.co.za
+            </a>
+            <a href="mailto:office@voorposprim.co.za">
+                <i class="fas fa-envelope"></i>
+                office@voorposprim.co.za
+            
             <div class="office-hours">
               <i class="fas fa-clock"></i>
               <div>
                  <strong>Office Hours</strong><br>
-                  Mon – Fri: 07:30 – 14:30
+                  Mon – Fri: 07:00 – 14:00
               </div>
           </div>
 
@@ -793,6 +906,84 @@ function revealOnScroll() {
 window.addEventListener("scroll", revealOnScroll);
 window.addEventListener("load", revealOnScroll);
 
+const leaves = document.querySelectorAll(".book-leaf");
+
+const nextBtn = document.getElementById("nextPage");
+const prevBtn = document.getElementById("prevPage");
+const indicator = document.getElementById("pageIndicator");
+const bookWrapper = document.querySelector(".book-wrapper");
+
+let currentPage = 0;
+
+function updateBook() {
+
+    leaves.forEach((leaf, index) => {
+
+        if (index < currentPage) {
+            leaf.classList.add("flipped");
+            leaf.style.zIndex = index + 1;
+        } else {
+            leaf.classList.remove("flipped");
+            leaf.style.zIndex = leaves.length - index + 1;
+        }
+
+    });
+
+    // Check whether the reader has reached the back cover
+    if (currentPage === leaves.length) {
+        bookWrapper.classList.add("book-ended");
+    } else {
+        bookWrapper.classList.remove("book-ended");
+    }
+
+    prevBtn.disabled = currentPage === 0;
+    nextBtn.disabled = currentPage === leaves.length;
+
+    const totalPages = leaves.length * 2 - 1; // 5 leaves = 9 numbered pages (if the 10th side is the back cover)
+
+    indicator.textContent =
+    currentPage === leaves.length
+    ? "End of booklet"
+    : `Page ${currentPage * 2 + 1} of ${totalPages}`; 
+
+}
+
+nextBtn.addEventListener("click", () => {
+
+    if (currentPage < leaves.length) {
+        currentPage++;
+        updateBook();
+    }
+
+});
+
+prevBtn.addEventListener("click", () => {
+
+    if (currentPage > 0) {
+        currentPage--;
+        updateBook();
+    }
+
+});
+
+leaves.forEach((leaf, index) => {
+
+    leaf.addEventListener("click", () => {
+
+        if (index === currentPage && currentPage < leaves.length) {
+            currentPage++;
+        }
+        else if (index === currentPage - 1 && currentPage > 0) {
+            currentPage--;
+        }
+
+        updateBook();
+
+    });
+
+});
+
+updateBook();
 //* CLASSROOM SLIDESHOW */
 /* =========================
    MILESTONE SLIDESHOW
