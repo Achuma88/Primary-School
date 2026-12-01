@@ -1,6 +1,6 @@
 Voorpos Primary School Website
 
-A primary school website designed to showcase school information, grades offered, sports, events, and learner support.
+A primary school website designed to showcase school information, grades offered, sports, events and learner support.
 The project includes a frontend website.
 
 📌 Features
