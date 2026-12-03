@@ -2618,6 +2618,46 @@ button {
 
     font-size:.9rem;
 }
+.contact-column {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch !important;
+    }
+
+    .contact-column .email-link {
+
+        display: flex !important;
+        flex-direction: row !important;
+
+        justify-content: flex-start !important;
+        align-items: center !important;
+
+        width: 100% !important;
+        box-sizing: border-box;
+
+        text-align: left !important;
+
+        padding-left: 25px !important;
+        margin: 0 0 18px 0 !important;
+
+        gap: 15px;
+    }
+
+    .contact-column .email-link i {
+
+        width: 20px !important;
+        min-width: 20px !important;
+
+        flex-shrink: 0;
+        text-align: center;
+    }
+
+    .contact-column .email-link span {
+
+        flex: 1;
+        text-align: left !important;
+    }
+
  .portfolio-link{
         display: inline-flex;
         align-items: center;
@@ -3259,23 +3299,34 @@ button {
     margin:6px 0;
 }
 
-.footer-column a{
 
-    color:#fff;
-    text-decoration:none;
+.footer-column a {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    align-items: center;
+    column-gap: 12px;
+
+    width: 340px;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    margin: 7px auto;
+
+    color: #fff;
+    text-decoration: none;
+    text-align: left;
 }
 
-.footer-column a:hover{
-
-    color:#4cc9ff;
+.footer-column a i {
+    color: #52b7ff;
+    margin: 0;
+    text-align: center;
 }
 
-.footer-column i{
-
-    color:#52b7ff;
-
-    margin-right:8px;
+.footer-column a:hover {
+    color: #4cc9ff;
 }
+
 
 /* Logo */
 
@@ -5677,12 +5728,23 @@ transition:0.3s;
 }
 /* GRID */
 .values-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* 👈 bigger cards */
-  gap: 30px;
-  margin-top: 40px;
+   display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 40px;
+    width: 100%;
+}
+@media (max-width: 1000px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
+@media (max-width: 600px) {
+    .values-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
 /* CARD */
 /*==========================
 CARD
