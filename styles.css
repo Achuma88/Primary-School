@@ -4872,80 +4872,131 @@ font-size: 19px;
 /* =========================================
    MOBILE RESPONSIVENESS
 ========================================= */
-
-@media(max-width: 650px) {
-
+/* =========================================
+   TABLETS (iPads, small laptops, landscape phones)
+   ========================================= */
+@media (max-width: 900px) {
     .history-book {
-
-        height: 390px;
-        width: 100%;
+        width: 92%;
+        max-width: 680px;
+        height: 440px;
+        margin: 0 auto;
     }
 
-    .book-left {
-
-        padding: 20px 12px;
+    .book-left,
+    .book-page {
+        padding: 24px 18px;
     }
 
     .book-left h2 {
-
-        font-size: 23px;
+        font-size: 26px;
+        line-height: 1.2;
     }
 
     .book-left p {
-
-        font-size: 12px;
-    }
-
-    .book-small {
-
-        font-size: 9px;
-    }
-
-    .book-page {
-
-        padding: 20px 12px;
+        font-size: 13px;
     }
 
     .page-year {
-
-        font-size: 25px;
+        font-size: 28px;
     }
 
     .book-page img {
-
-        height: 125px;
+        height: 150px;
+        width: 100%;
+        object-fit: cover;
     }
 
     .book-page h3 {
-
-        font-size: 16px;
-
+        font-size: 18px;
         margin: 12px 0 6px;
     }
 
     .book-page p {
-
-        font-size: 11px;
+        font-size: 12px;
+        line-height: 1.45;
     }
 
     .final-page h2 {
-
-        font-size: 20px;
-    }
-
-    .book-controls {
-
-        gap: 12px;
-    }
-
-    .book-controls button {
-
-        padding: 10px 14px;
-
-        font-size: 12px;
+        font-size: 22px;
+        line-height: 1.25;
     }
 }
 
+/* =========================================
+   MOBILE DEVICES (Phones)*/
+ @media (max-width: 650px) {
+    .history-book {
+        width: 100%;
+        max-width: 400px;
+        height: 330px;
+        margin: 0 auto;
+    }
+
+    .book-left,
+    .book-page {
+        padding: 14px 10px;
+        box-sizing: border-box;
+    }
+
+    .book-left h2 {
+        font-size: 16px;
+        line-height: 1.15;
+    }
+
+    .book-left p {
+        font-size: 9px;
+        line-height: 1.3;
+    }
+
+    .book-small {
+        font-size: 8px;
+        line-height: 1.2;
+    }
+
+    .page-year {
+        font-size: 20px;
+    }
+
+    .book-page img {
+        height: 90px;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+
+    .book-page h3 {
+        font-size: 13.5px;
+        margin: 8px 0 4px;
+        line-height: 1.2;
+    }
+
+    .book-page p {
+        font-size: 10px;
+        line-height: 1.3;
+    }
+
+    .final-page h2 {
+        font-size: 15.5px;
+        line-height: 1.2;
+    }
+
+    .final-page img,
+    .book-left img {
+        max-width: 52px;
+        height: auto;
+    }
+
+    .book-controls {
+        gap: 8px;
+        margin-top: 10px;
+    }
+
+    .book-controls button {
+        padding: 8px 12px;
+        font-size: 11.5px;
+    }
+}
 /* ===================================
    CLASSROOM SHOWCASE
 =================================== */
