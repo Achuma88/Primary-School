@@ -4226,12 +4226,22 @@ font-size: 19px;
 
 /* Book wrapper */
 
+
+/* =========================================
+   BOOK WRAPPER
+========================================= */
+
 .book-wrapper {
     perspective: 2000px;
     display: flex;
     justify-content: center;
     padding: 20px;
 }
+
+
+/* =========================================
+   ANTIQUE LEATHER BOOK
+========================================= */
 
 .history-book {
     position: relative;
@@ -4244,11 +4254,32 @@ font-size: 19px;
 
     perspective: 2000px;
     transform-style: preserve-3d;
+
+    background:
+        linear-gradient(
+            90deg,
+            #281509,
+            #59381d 48%,
+            #281509 50%,
+            #59381d 52%,
+            #281509
+        );
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,0.55),
+        0 5px 12px rgba(0,0,0,0.4),
+        inset 0 0 25px rgba(0,0,0,0.8);
 }
 
-/* Static left page */
+
+/* =========================================
+   STATIC LEFT PAGE
+========================================= */
 
 .book-left {
+
     position: absolute;
     left: 0;
     top: 0;
@@ -4259,54 +4290,126 @@ font-size: 19px;
     box-sizing: border-box;
     padding: 55px 35px;
 
-    background: #eed08d;
-    color: #523709c6;
+    background:
+        radial-gradient(
+            ellipse at 10% 10%,
+            rgba(105, 63, 20, 0.24),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 90% 90%,
+            rgba(105, 63, 20, 0.25),
+            transparent 40%
+        ),
+        linear-gradient(
+            90deg,
+            rgba(103, 63, 23, 0.25),
+            transparent 15%,
+            transparent 85%,
+            rgba(92, 55, 16, 0.2)
+        ),
+        linear-gradient(
+            135deg,
+            #f3e2ba,
+            #e8d09c 45%,
+            #d4b77f
+        );
 
+    color: #493016;
 
+    border: 1px solid #a98550;
     border-radius: 8px 0 0 8px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 0.3px;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
 
-    box-shadow: inset -10px 0 20px rgba(0,0,0,0.08);
+    box-shadow:
+        inset -12px 0 22px rgba(75, 45, 12, 0.25),
+        inset 0 0 40px rgba(117, 77, 25, 0.18),
+        3px 3px 8px rgba(0, 0, 0, 0.2);
 }
 
+/* Decorative antique border */
+
+.book-left::before {
+
+    content: "";
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid rgba(105, 69, 30, 0.4);
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   LEFT PAGE TYPOGRAPHY
+========================================= */
+
 .book-small {
+
     font-size: 12px;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
     font-weight: bold;
+
+    color: #795426;
+    text-transform: uppercase;
 }
 
 .book-left h2 {
+
+    font-family: Georgia, serif;
+
     font-size: 38px;
     margin: 25px 0;
-    color: #352303c6;
+
+    color: #493016;
+
+    letter-spacing: 1px;
 }
 
 .book-left p {
+
     line-height: 1.8;
     font-size: 17px;
-    color: #523709c6;
+
+    color: #563b20;
 }
 
 .book-footer {
+
     margin-top: auto;
+
     font-size: 11px;
     letter-spacing: 2px;
     font-weight: bold;
+
+    color: #75512b;
 }
 
 .book-line {
-    width: 55px;
-    height: 4px;
-    background: #ffc400;
+
+    width: 65px;
+    height: 3px;
+
+    background: #9c7134;
+
     margin: 10px auto 25px;
 }
 
-/* Turning pages */
+
+/* =========================================
+   TURNING PAGES
+========================================= */
 
 .book-leaf {
+
     position: absolute;
     top: 0;
     right: 0;
@@ -4323,12 +4426,17 @@ font-size: 19px;
 }
 
 .book-leaf.flipped {
+
     transform: rotateY(-180deg);
 }
 
-/* Page appearance */
+
+/* =========================================
+   ANTIQUE PARCHMENT PAGE DESIGN
+========================================= */
 
 .book-page {
+
     position: absolute;
     inset: 0;
 
@@ -4338,205 +4446,506 @@ font-size: 19px;
     box-sizing: border-box;
     padding: 35px 30px;
 
-    background: #eed08d;
-    color: #523709c6;
+    /* Aged parchment texture */
+
+    background:
+
+        radial-gradient(
+            ellipse at 15% 15%,
+            rgba(126, 76, 28, 0.25),
+            transparent 32%
+        ),
+
+        radial-gradient(
+            ellipse at 85% 80%,
+            rgba(126, 76, 28, 0.22),
+            transparent 35%
+        ),
+
+        radial-gradient(
+            ellipse at 50% 50%,
+            rgba(255, 246, 215, 0.25),
+            transparent 75%
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(110, 69, 25, 0.22),
+            transparent 12%,
+            transparent 88%,
+            rgba(110, 69, 25, 0.18)
+        ),
+
+        linear-gradient(
+            135deg,
+            #f3e4c0,
+            #e9d4a7 50%,
+            #d6ba83
+        );
+
+    color: #493016;
 
     display: flex;
     flex-direction: column;
     align-items: center;
 
+    font-family: Georgia, "Times New Roman", serif;
+
+    border: 1px solid #b18c53;
+
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
 
     overflow: hidden;
+
+    box-shadow:
+        inset 0 0 30px rgba(83, 51, 17, 0.2),
+        inset 0 0 65px rgba(117, 77, 25, 0.13);
 }
 
+
+/* Decorative inner border */
+
+.book-page::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid rgba(105, 69, 30, 0.38);
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+
+/* Additional aged paper details */
+
+.book-page::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        radial-gradient(
+            circle at 8% 90%,
+            rgba(105, 63, 20, 0.15),
+            transparent 16%
+        ),
+        radial-gradient(
+            circle at 95% 8%,
+            rgba(105, 63, 20, 0.15),
+            transparent 18%
+        );
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+
+/* =========================================
+   FRONT AND BACK PAGE SHADOWS
+========================================= */
+
 .book-front {
+
     border-radius: 0 8px 8px 0;
-    box-shadow: inset 10px 0 20px rgba(0,0,0,0.06);
+
+    box-shadow:
+        inset 12px 0 22px rgba(75, 45, 12, 0.18),
+        inset 0 0 25px rgba(0,0,0,0.08);
 }
 
 .book-back {
+
     transform: rotateY(180deg);
+
     border-radius: 8px 0 0 8px;
-    box-shadow: inset -10px 0 20px rgba(0,0,0,0.06);
-}
-/* Normal booklet position */
-.history-book {
-    transition: transform 0.8s ease;
-}
 
-/* Centre the back cover at the end */
-.book-wrapper.book-ended .history-book {
-    transform: translateX(25%);
+    box-shadow:
+        inset -12px 0 22px rgba(75, 45, 12, 0.18),
+        inset 0 0 25px rgba(0,0,0,0.08);
 }
 
 
-/* Page details */
+/* =========================================
+   PAGE DETAILS
+========================================= */
 
 .page-number {
+
     align-self: flex-end;
-    color: #523709c6;
+
+    color: #765329;
+
     font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
 }
 
 .page-year {
-    color: #3d2803c6;
+
+    color: #5a3919;
+
+    font-family: Georgia, serif;
+
     font-size: 35px;
     font-weight: 800;
+
+    letter-spacing: 2px;
+
     margin: 8px 0 15px;
+
+    text-shadow: 1px 1px 1px rgba(255,255,255,0.3);
 }
 
+
+/* Historical photographs */
+
 .book-page img {
+
     width: 100%;
     height: 185px;
 
     object-fit: contain;
-    border-radius: 4px;
+
+    padding: 5px;
+
+    box-sizing: border-box;
+
+    background: #d6bd8d;
+
+    border: 2px solid #a98550;
+
+    border-radius: 2px;
+
+    box-shadow:
+        0 5px 12px rgba(57, 35, 12, 0.3),
+        inset 0 0 8px rgba(0,0,0,0.2);
+
+    
 }
+.book-leaf {
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+
+    will-change: transform;
+}
+
+.book-page {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+}
+
+.book-front {
+    transform: rotateY(0deg);
+}
+
+.book-back {
+    transform: rotateY(180deg);
+}
+
+
+/* Historical headings */
 
 .book-page h3 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
     font-size: 22px;
+
     margin: 18px 0 8px;
+
+    color: #503318;
+
+    text-align: center;
+
+    letter-spacing: 0.5px;
 }
+
+
+/* Historical descriptions */
 
 .book-page p {
-    color: #555;
+
+    color: #543a20;
+
+    font-family: Georgia, serif;
+
     font-size: 14px;
+
     line-height: 1.6;
+
     margin: 0;
+
+    text-align: center;
 }
 
-/* Final page */
+
+/* =========================================
+   FINAL PAGE - ANTIQUE LEATHER
+========================================= */
 
 .final-page {
+
     justify-content: center;
-    background: #14264f;
-    color: white;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #684522,
+            transparent 75%
+        ),
+        linear-gradient(
+            135deg,
+            #402511,
+            #211309 55%,
+            #55371d
+        );
+
+    color: #e8d09b;
+
+    border: 2px solid #9c7134;
+
+    box-shadow:
+        inset 0 0 30px rgba(0,0,0,0.8),
+        inset 0 0 12px rgba(214, 177, 105, 0.25);
+}
+
+.final-page::before {
+
+    border: 2px solid rgba(198, 158, 89, 0.65);
 }
 
 .final-page h2 {
+
+    font-family: Georgia, serif;
+
     font-size: 30px;
     line-height: 1.4;
+
+    color: #e8d09b;
+
+    text-align: center;
+
+    letter-spacing: 1px;
 }
 
 .final-page p {
-    color: #ffc400;
+
+    color: #d8b46e;
+
     font-weight: bold;
+
     letter-spacing: 2px;
 }
 
-.final-page .book-footer {
-    color: white;
+.final-page img {
+
+    width: 100px;
+    height: 100px;
+
+    object-fit: contain;
+
+    background: transparent;
+    border: none;
+
+    box-shadow: none;
+    filter: none;
 }
 
-/* Navigation */
+.final-page .book-footer {
 
-.book-controls {
+    color: #e8d09b;
+}
+
+
+/* =========================================
+   BOOK POSITION AT THE END
+========================================= */
+
+.history-book {
+
+    transition: transform 0.8s ease;
+}
+
+/* Hide the empty right-hand page at the end */
+.book-wrapper.book-ended .history-book {
+
+     transform: translateX(25%);
+
+    /* Remove the empty leather background */
+    background: transparent;
+
+    /* Remove outer book shadow */
+    box-shadow: none;
+
+    border: none;
+}
+
+.book-wrapper.book-ended {
+
     display: flex;
     justify-content: center;
+}
+
+.book-wrapper.book-ended .history-book {
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   NAVIGATION CONTROLS
+========================================= */
+
+.book-controls {
+
+    display: flex;
+
+    justify-content: center;
     align-items: center;
+
     gap: 35px;
+
     margin-top: 35px;
 }
 
 .book-controls button {
+
     padding: 12px 25px;
 
-    background: #14264f;
-    color: white;
+    background: #392413;
 
-    border: 1px solid #ffc400;
+    color: #e8d09b;
+
+    border: 1px solid #b58b48;
+
     border-radius: 5px;
 
     font-weight: 600;
+
     cursor: pointer;
 
     transition: 0.3s;
 }
 
 .book-controls button:hover:not(:disabled) {
-    background: #ffc400;
-    color: #14264f;
+
+    background: #b58b48;
+
+    color: #28190d;
 }
 
 .book-controls button:disabled {
+
     opacity: 0.35;
+
     cursor: not-allowed;
 }
 
 #pageIndicator {
-    color: white;
+
+    color: #e8d09b;
+
+    font-family: Georgia, serif;
+
     font-size: 14px;
 }
-/* Center the booklet when it reaches the back cover */
-.book-wrapper.book-ended {
-    display: flex;
-    justify-content: center;
-}
 
-.book-wrapper.book-ended .history-book {
-    margin: 0 auto;
-}
-/* Mobile */
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
 
 @media(max-width: 650px) {
 
     .history-book {
+
         height: 390px;
         width: 100%;
     }
 
     .book-left {
+
         padding: 20px 12px;
     }
 
     .book-left h2 {
+
         font-size: 23px;
     }
 
     .book-left p {
+
         font-size: 12px;
     }
 
     .book-small {
+
         font-size: 9px;
     }
 
     .book-page {
+
         padding: 20px 12px;
     }
 
     .page-year {
+
         font-size: 25px;
     }
 
     .book-page img {
+
         height: 125px;
     }
 
     .book-page h3 {
+
         font-size: 16px;
+
         margin: 12px 0 6px;
     }
 
     .book-page p {
+
         font-size: 11px;
     }
 
     .final-page h2 {
+
         font-size: 20px;
     }
 
     .book-controls {
+
         gap: 12px;
     }
 
     .book-controls button {
+
         padding: 10px 14px;
+
         font-size: 12px;
     }
 }
+
 /* ===================================
    CLASSROOM SHOWCASE
 =================================== */
