@@ -8574,6 +8574,7 @@ sp-hero-text{
 .intro-text {
  margin-bottom: 30px;
   color:white;
+  font-size: 15px;
 }
 /* =========================
    OPERATING HOURS CARD
@@ -9368,7 +9369,7 @@ sp-hero-text{
         margin:0 auto;
         text-align:justify;
         line-height:1.9;
-        font-size:16px;
+        font-size:13px;
     }
 
     /* Hours card */
