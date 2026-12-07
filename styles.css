@@ -5783,6 +5783,33 @@ SMALL PHONES
 
     z-index:2;
 }
+/* FIX MARIMBAS CARD */
+/* MARIMBAS MOBILE FIX */
+@media (max-width: 1024px) {
+
+    .marimbas-card .culture-icon {
+        position: relative;
+
+        top: auto;
+        left: 50%;
+
+        transform: translateX(-50%);
+
+        margin-top: -32px;
+        margin-bottom: 0;
+
+        width: 65px;
+        height: 65px;
+
+        z-index: 2;
+    }
+
+    .marimbas-card .culture-content {
+        padding-top: 12px;
+        margin-top: 0;
+    }
+
+}
 
 /* ===========================
    CONTENT
@@ -5824,6 +5851,13 @@ SMALL PHONES
         height:65px;
         font-size:24px;
     }
+}
+@media (max-width: 480px) {
+
+    .culture-icon {
+        top: 205px;
+    }
+
 }
 /* SPORTS GALLERY */
 
