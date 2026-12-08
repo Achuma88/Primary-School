@@ -81,7 +81,7 @@ const events = [
   {
     date: "2026-06-16",
     title: "Youth Day Celebration",
-    description: "Cultural and sports activities"
+    description: "Cultural  and sports activities"
   }
 ];
 

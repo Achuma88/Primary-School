@@ -2315,21 +2315,21 @@ button {
     gap:50px;
 }
 
-.footer-brand img{
+.footer-br and img{
 
     width:60px;
 
     margin-bottom:20px;
 }
 
-.footer-brand h2{
+.footer-br and h2{
 
     font-size:20px;
 
     margin-bottom:15px;
 }
 
-.footer-brand p{
+.footer-br and p{
 
     color:#d9d9d9;
 
@@ -2588,28 +2588,28 @@ button {
     justify-content:center;
 }
 
-.footer-brand{
+.footer-br and{
     display:flex;
     flex-direction:column;
     align-items:center;
     text-align:center;
 }
 
-.footer-brand img{
+.footer-br and img{
     width:60px;
     margin-bottom:20px;
 }
 
-.footer-brand p{
+.footer-br and p{
     max-width:300px;
     margin:0 auto;
 }
 
-.footer-brand .social-icons{
+.footer-br and .social-icons{
     justify-content:center;
 }
 
-.footer-brand h2{
+.footer-br and h2{
 
     font-size:1.6rem;
 }
@@ -2885,7 +2885,7 @@ button {
     display: none;
 }
 
-/* Senior Phase standalone layout */
+/* Senior Phase st andalone layout */
 .overview-grid.senior-only {
     grid-template-columns: 1fr;
 }
@@ -4555,7 +4555,7 @@ font-size: 19px;
 
 
 /* =========================================
-   FRONT AND BACK PAGE SHADOWS
+   FRONT  and BACK PAGE SHADOWS
 ========================================= */
 
 .book-front {
@@ -4784,7 +4784,7 @@ font-size: 19px;
     transition: transform 0.8s ease;
 }
 
-/* Hide the empty right-hand page at the end */
+/* Hide the empty right-h and page at the end */
 .book-wrapper.book-ended .history-book {
 
      transform: translateX(25%);
@@ -4873,7 +4873,7 @@ font-size: 19px;
    MOBILE RESPONSIVENESS
 ========================================= */
 /* =========================================
-   TABLETS (iPads, small laptops, landscape phones)
+   TABLETS (iPads, small laptops, l andscape phones)
    ========================================= */
 @media (max-width: 900px) {
     .history-book {
@@ -6576,7 +6576,7 @@ object-fit:cover;
         font-size:1.5rem;
     }
 }
-@media (min-width:769px) and (max-width:1024px){
+@media (min-width:769px)  and (max-width:1024px){
 
     .values-grid{
         display:grid;
