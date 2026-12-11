@@ -2315,21 +2315,21 @@ button {
     gap:50px;
 }
 
-.footer-br and img{
+.footer-brand img{
 
     width:60px;
 
     margin-bottom:20px;
 }
 
-.footer-br and h2{
+.footer-brand h2{
 
     font-size:20px;
 
     margin-bottom:15px;
 }
 
-.footer-br and p{
+.footer-brand p{
 
     color:#d9d9d9;
 
@@ -2588,28 +2588,28 @@ button {
     justify-content:center;
 }
 
-.footer-br and{
+.footer-brand{
     display:flex;
     flex-direction:column;
     align-items:center;
     text-align:center;
 }
 
-.footer-br and img{
+.footer-brand img{
     width:60px;
     margin-bottom:20px;
 }
 
-.footer-br and p{
+.footer-brand p{
     max-width:300px;
     margin:0 auto;
 }
 
-.footer-br and .social-icons{
+.footer-brand .social-icons{
     justify-content:center;
 }
 
-.footer-br and h2{
+.footer-brand h2{
 
     font-size:1.6rem;
 }
